@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1,0,3,"Lee, Mr. Samuel",male,28.3,0,0,A/5 244962,8.6633,,S
+2,0,1,"Evans, Mr. Samuel",male,,0,1,C.A. 444143,67.5089,,S
+3,0,1,"Davis, Mr. Ali",male,45.9,0,3,STON/O 83627,8.759,,C
+4,1,3,"Moore, Miss Emily",female,,1,0,STON/O 667563,6.9798,,S
+5,1,2,"King, Miss Kristina",female,30.4,0,2,C.A. 585004,31.133,,S
+6,0,3,"Thomas, Mr. David",male,44.1,0,0,STON/O 928657,6.4108,,S
+7,0,2,"Andersson, Mr. Michael",male,,0,0,A/5 535277,3.2229,,S
+8,1,1,"Ferrari, Mrs. Agnes",female,40.8,4,1,714328,68.9284,A88,S
+9,0,2,"Wright, Major Michael",male,15.1,0,0,W./C. 670987,13.3476,,S
+10,0,3,"Williams, Mrs. Selma",female,24.7,0,4,W./C. 323451,10.2458,,S
+11,0,3,"Lewis, Miss Elise",female,32.4,3,0,S.O.C. 915812,0,,C
+12,1,3,"Ricci, Miss Kristina",female,,0,0,355508,1.9844,G59,S
+13,1,1,"Sullivan, Ms. Elizabeth",female,41.3,0,0,S.O.C. 605201,139.3107,A105,S
+14,0,1,"Wilson, Rev. Nils",male,45.4,0,0,W./C. 115576,78.1914,A138,S
+15,0,2,"Martin, Mr. Henry",male,49.0,4,2,W./C. 248861,19.9143,,S
+16,1,1,"Berg, Mr. Harold",male,42.8,0,2,W./C. 583765,36.9339,,S
+17,1,1,"O'Brien, Mr. Ivan",male,27.8,1,0,S.O.C. 85002,56.138,,S
+18,1,1,"Davis, Mrs. Hulda",female,26.1,0,2,A/5 703258,105.7364,,S
+19,1,2,"Taylor, Ms. Maria",female,20.7,0,0,S.O.C. 279082,11.1238,D18,C
+20,0,2,"Johnson, Mr. Richard",male,8.2,0,1,PC 122035,12.2053,,C
+21,1,1,"Campbell, Mr. Alfred",male,39.8,0,0,W./C. 291120,167.4085,A34,S
+22,1,2,"White, Miss Bridget",female,46.1,0,1,S.O.C. 580364,5.4933,C11,S
+23,0,3,"Turner, Mrs. Julia",female,17.2,1,3,C.A. 163060,15.0941,,S
+24,1,1,"Sullivan, Mrs. Bridget",female,24.8,1,0,A/5 826622,111.3682,,S
+25,1,1,"Mitchell, Mr. Nils",male,33.5,0,0,W./C. 293683,45.9441,B103,S
+26,1,3,"Campbell, Mr. Michael",male,17.4,1,0,S.O.C. 122263,7.374,,S
+27,1,2,"Green, Miss Amelia",female,43.4,0,0,W./C. 131679,26.2883,,S
+28,0,2,"Scott, Mr. Peter",male,44.0,1,0,PC 426800,14.4952,,S
+29,0,2,"Ricci, Mr. David",male,12.3,3,0,C.A. 89914,18.7535,,S
+30,0,3,"Carter, Mr. Patrick",male,,0,0,STON/O 641967,11.1403,,S
+31,1,1,"Smith, Mrs. Emily",female,,1,2,W./C. 446798,67.4003,B133,S
+32,1,3,"O'Brien, Miss Catherine",female,,1,0,C.A. 936351,0.5827,,C
+33,0,3,"Evans, Rev. Patrick",male,24.4,0,0,PC 462239,13.6252,,S
+34,0,3,"Thomas, Mr. Joseph",male,28.8,0,0,217881,12.4716,,Q
+35,1,1,"Nilsson, Mrs. Helen",female,29.7,0,2,W./C. 440375,16.7141,,C
+36,0,3,"Lindqvist, Mr. Harold",male,21.1,1,2,S.O.C. 561069,14.9329,,S
+37,0,3,"Kelly, Mr. Thomas",male,26.7,0,1,STON/O 292773,10.1192,,S
+38,0,1,"Thomas, Mr. Walter",male,17.3,0,0,A/5 210044,109.6414,A30,S
+39,1,1,"White, Miss Alice",female,25.8,0,0,S.O.C. 27925,127.2418,,S
+40,0,3,"Stewart, Mr. Patrick",male,,0,0,S.O.C. 821652,7.1706,G110,S
+41,1,1,"Lee, Master Oscar",male,5.4,1,0,A/5 457641,101.7467,,S
+42,1,3,"Parker, Miss Clara",female,35.9,0,2,PC 925457,2.0636,,S
+43,0,2,"Campbell, Mr. Erik",male,35.1,1,0,PC 583789,44.2722,E105,S
+44,0,3,"Williams, Mrs. Helen",female,26.6,0,0,PC 697212,5.0657,,S
+45,0,3,"Mitchell, Mr. Daniel",male,19.4,0,0,S.O.C. 998067,10.2448,,S
+46,0,3,"Scott, Mlle. Jane",female,18.6,0,0,C.A. 561081,11.0684,,S
+47,0,3,"Edwards, Rev. George",male,27.2,0,0,265742,15.3127,,S
+48,1,1,"Stewart, Master Joseph",male,3.9,0,0,S.O.C. 830151,63.5002,,C
+49,1,2,"Murphy, Mlle. Hulda",female,53.6,0,1,C.A. 222275,29.3784,,S
+50,1,1,"Esposito, Mr. Oscar",male,42.2,1,0,C.A. 245762,142.248,,C
+51,0,3,"Carter, Mrs. Bridget",female,40.7,0,0,PC 624948,4.9058,,S
+52,0,2,"Weber, Col. Karl",male,17.5,1,0,S.O.C. 263529,25.1463,C148,S
+53,1,1,"Wright, Mrs. Hulda",female,24.5,0,0,C.A. 854797,7.4681,A121,S
+54,1,2,"Fischer, Mrs. Maria",female,47.3,0,0,PC 265659,13.8124,,Q
+55,0,2,"Wilson, Mr. Ivan",male,19.1,0,0,A/5 281028,32.8296,,Q
+56,1,2,"Roberts, Miss Sofia",female,29.4,0,0,W./C. 958276,21.54,C40,S
+57,0,3,"Turner, Capt. Lars",male,29.0,0,0,A/5 906997,12.5649,,C
+58,0,3,"Edwards, Master Daniel",male,11.8,0,0,W./C. 156813,4.5669,,C
+59,1,2,"Berg, Mrs. Lena",female,33.8,1,0,C.A. 496951,14.9292,,S
+60,1,3,"Sullivan, Mrs. Anna",female,,1,0,S.O.C. 955667,1.2262,,C
+61,1,2,"Campbell, Miss Helen",female,24.9,1,1,W./C. 560543,6.4417,,S
+62,0,3,"Roberts, Miss Anna",female,55.4,1,0,798305,1.7705,,C
+63,1,2,"Anderson, Mrs. Anna",female,26.0,0,0,W./C. 189803,23.9703,,S
+64,0,3,"Ferrari, Mr. Mohamed",male,10.6,1,0,PC 711526,11.863,,S
+65,1,3,"Colombo, Miss Bridget",female,,0,0,STON/O 112834,10.523,,Q
+66,1,2,"Wilson, Mrs. Sarah",female,,1,1,PC 814423,32.9845,,S
+67,0,2,"Davis, Mr. Robert",male,17.7,1,0,PC 343589,24.7827,,S
+68,0,1,"Parker, Mr. Anders",male,,0,1,STON/O 846664,57.3715,,S
+69,1,1,"Holm, Miss Kristina",female,,1,0,W./C. 414741,157.6302,B32,S
+70,0,3,"Petersen, Miss Clara",female,25.2,1,0,S.O.C. 233120,11.1199,,S
+71,0,3,"Jones, Mrs. Margaret",female,20.5,1,0,STON/O 390033,10.1047,,C
+72,0,3,"Martin, Dr. Joseph",male,,0,2,PC 35305,8.7174,,S
+73,1,2,"Holm, Mrs. Sofia",female,23.5,4,2,W./C. 477805,25.7908,,Q
+74,0,1,"Adams, Mr. Giuseppe",male,44.5,1,0,W./C. 155721,92.9477,A34,S
+75,0,3,"Roberts, Mr. Robert",male,11.9,0,0,A/5 778747,7.8407,,S
+76,0,2,"Davis, Col. Samuel",male,32.3,1,0,PC 481292,18.4374,,C
+77,0,2,"Moore, Mr. Olof",male,28.0,0,0,S.O.C. 664829,6.4344,,S
+78,0,2,"Nelson, Rev. Edward",male,21.9,1,0,W./C. 476528,6.9917,,S
+79,1,2,"Moore, Mrs. Helen",female,39.6,0,0,W./C. 137435,7.5357,,S
+80,0,1,"Wilson, Rev. Anton",male,,0,0,S.O.C. 533060,61.5637,B124,S
+81,1,1,"Carter, Mrs. Fatima",female,,1,3,W./C. 652924,36.6143,B69,S
+82,0,2,"Hall, Mrs. Julia",female,20.6,0,0,C.A. 33146,30.3091,,S
+83,1,1,"Wilson, Mr. Giuseppe",male,48.0,1,0,286320,40.6394,,S
+84,1,1,"Schmidt, Mr. Edward",male,44.4,0,0,S.O.C. 58443,113.8405,A66,S
+85,0,1,"Mitchell, Mr. Robert",male,40.5,1,1,417359,87.5965,A81,S
+86,1,3,"Kelly, Mrs. Margaret",female,22.8,3,0,C.A. 965448,6.5375,,S
+87,0,2,"King, Mr. Alfred",male,38.2,0,0,A/5 950928,21.5257,,S
+88,1,1,"Taylor, Mr. Albert",male,29.0,1,0,W./C. 592119,82.7082,,S
+89,0,3,"Thomas, Mr. David",male,14.1,0,1,S.O.C. 59900,8.8267,,S
+90,0,2,"Weber, Mr. Charles",male,33.1,0,2,C.A. 940394,41.1739,,S
+91,0,3,"Larsson, Mr. Olof",male,,0,0,260778,12.7909,,Q
+92,0,3,"Larsson, Mr. Peter",male,38.4,0,0,S.O.C. 712332,12.281,,S
+93,0,3,"Hall, Mrs. Catherine",female,,0,0,C.A. 411997,15.4144,,S
+94,1,3,"Andersson, Mr. Anders",male,36.4,0,0,A/5 359332,15.4617,,S
+95,1,1,"Jones, Miss Fatima",female,35.5,1,0,S.O.C. 396019,94.2993,,S
+96,1,3,"Roberts, Miss Julia",female,,0,0,W./C. 471735,12.6037,,S
+97,0,3,"Ricci, Mrs. Ellen",female,23.1,0,3,W./C. 210398,14.807,,S
+98,0,2,"Clark, Col. Luigi",male,30.7,1,0,STON/O 97168,12.0453,,S
+99,1,2,"Petersen, Mr. Thomas",male,39.7,0,2,W./C. 750421,19.6666,,C
+100,0,1,"Esposito, Master Robert",male,0.6,0,0,W./C. 157782,18.5309,A74,S
+101,0,1,"White, Mr. Hassan",male,,0,0,C.A. 541410,60.5368,B37,S
+102,0,1,"Moore, Mr. Albert",male,21.0,0,1,S.O.C. 582070,156.0833,A12,S
+103,1,3,"Lee, Mr. Henry",male,24.2,0,0,W./C. 675020,5.5237,,C
+104,0,3,"Colombo, Mrs. Amelia",female,30.3,1,0,PC 541418,18.4424,,C
+105,0,3,"Wilson, Mr. Peter",male,,0,0,PC 459176,16.3365,,S
+106,0,3,"Moore, Mr. Anders",male,14.4,0,0,W./C. 190222,5.777,,S
+107,0,2,"Davis, Mr. Olof",male,27.5,2,0,STON/O 288892,8.6676,E104,S
+108,0,3,"Ricci, Miss Catherine",female,11.4,0,1,PC 380742,5.2039,,S
+109,0,3,"Eriksson, Mr. Giuseppe",male,33.7,0,0,28172,9.4716,,S
+110,0,2,"Schmidt, Mr. Hassan",male,18.3,0,0,A/5 943333,12.1631,,Q
+111,0,3,"Stewart, Miss Elise",female,,1,2,C.A. 183547,0,,S
+112,1,1,"Petersen, Mr. Erik",male,46.3,1,0,STON/O 752759,77.7531,,S
+113,1,3,"Romano, Miss Maria",female,19.8,1,0,S.O.C. 191802,9.7147,,S
+114,0,3,"King, Mrs. Johanna",female,31.6,3,0,PC 888025,8.5751,,S
+115,0,3,"Weber, Mr. Hassan",male,13.9,0,0,S.O.C. 355019,6.4049,,S
+116,1,3,"Adams, Mr. Giuseppe",male,12.6,0,0,PC 674088,13.5718,,S
+117,1,3,"Young, Miss Elizabeth",female,18.3,0,0,C.A. 335827,10.3337,,C
+118,0,3,"Roberts, Mr. Luigi",male,24.2,0,0,STON/O 907141,13.7516,,S
+119,0,3,"Scott, Mr. Giuseppe",male,13.0,0,0,95423,10.0655,,S
+120,0,3,"Esposito, Mr. Thomas",male,29.8,0,0,PC 801961,10.1225,,S
+121,1,1,"Weber, Mr. Peter",male,18.7,0,0,A/5 102377,56.9738,A143,Q
+122,0,3,"Jones, Mr. Johan",male,19.4,0,0,S.O.C. 147570,14.9117,,S
+123,1,1,"Weber, Miss Jane",female,,0,0,PC 498960,95.3932,,Q
+124,0,3,"Esposito, Miss Lena",female,16.2,0,3,S.O.C. 606693,10.2283,,S
+125,1,3,"Jones, Miss Clara",female,28.2,1,0,STON/O 329930,5.4968,,S
+126,0,3,"Adams, Mr. Thomas",male,30.0,5,0,STON/O 329993,15.3436,,S
+127,0,3,"Mueller, Miss Amelia",female,22.0,0,0,A/5 988219,14.1421,,S
+128,0,3,"Hansen, Mr. Daniel",male,,0,0,W./C. 844700,9.2881,,S
+129,0,3,"Nelson, Mr. Michael",male,2.4,1,0,S.O.C. 777880,7.2094,,S
+130,0,3,"Sullivan, Mr. Thomas",male,38.9,0,0,A/5 427673,15.0681,,C
+131,0,3,"Anderson, Mrs. Jane",female,,0,0,S.O.C. 775568,8.0254,,S
+132,0,3,"Hill, Master Karl",male,,4,2,10717,0,,S
+133,0,3,"Walker, Mr. Ivan",male,,0,0,347747,12.8956,,S
+134,0,3,"Lindqvist, Mrs. Fatima",female,,0,0,C.A. 101018,14.7249,,S
+135,0,2,"Parker, Mr. Patrick",male,,0,0,275258,11.2597,C120,S
+136,0,2,"Collins, Mr. Richard",male,17.4,0,2,STON/O 161626,0,,S
+137,0,3,"Turner, Mrs. Clara",female,33.4,0,1,S.O.C. 469449,5.3355,,S
+138,1,3,"Kelly, Mrs. Elise",female,,0,0,C.A. 612474,9.1656,,C
+139,1,2,"Anderson, Mr. Oscar",male,26.0,0,0,783032,12.4071,,S
+140,1,2,"Thomas, Lady Anna",female,,0,0,A/5 807325,29.4437,,Q
+141,1,2,"Walker, Mrs. Agnes",female,40.8,0,0,S.O.C. 413151,4.1308,,S
+142,0,1,"Hansen, Mr. Ivan",male,,0,0,PC 198636,68.3689,,C
+143,1,1,"Williams, Lady Fatima",female,54.7,0,0,W./C. 52040,102.0354,A103,S
+144,0,3,"Collins, Miss Catherine",female,36.3,0,1,W./C. 337241,6.715,,C
+145,0,3,"Wright, Mr. Daniel",male,14.5,4,2,C.A. 400669,12.5835,,S
+146,0,2,"Carter, Mr. Ivan",male,25.2,2,0,STON/O 585357,2.5355,,S
+147,1,2,"Jackson, Rev. Olof",male,31.6,0,0,917057,17.1435,E144,S
+148,1,1,"Scott, Mrs. Mary",female,,0,5,STON/O 959861,82.5343,A142,S
+149,0,2,"Fischer, Mr. Richard",male,43.6,1,0,W./C. 881521,17.1218,,S
+150,1,3,"Palsson, Lady Elise",female,31.1,0,0,S.O.C. 874844,10.1697,,S
+151,0,3,"Nilsson, Mr. Erik",male,37.6,1,0,S.O.C. 673985,15.8733,,S
+152,1,3,"Mitchell, Rev. Robert",male,21.8,0,0,STON/O 392329,16.6174,,Q
+153,0,3,"Evans, Mr. Oscar",male,30.3,0,0,C.A. 707774,0,,Q
+154,0,3,"Parker, Master Michael",male,1.6,3,0,A/5 732105,15.007,,S
+155,0,3,"Lindqvist, Mrs. Fatima",female,21.8,0,0,STON/O 887392,9.4475,,C
+156,1,3,"Mitchell, Ms. Johanna",female,39.1,0,0,718675,2.296,,C
+157,0,3,"Adams, Mr. David",male,25.2,0,0,A/5 592353,2.1037,,C
+158,1,2,"Moore, Miss Fatima",female,33.3,0,1,PC 635565,19.4663,,Q
+159,1,2,"Romano, Miss Sarah",female,15.3,0,0,C.A. 399535,38.7326,E76,C
+160,0,3,"O'Brien, Mr. Joseph",male,45.1,0,1,139943,16.5083,,S
+161,1,3,"Jackson, Mr. Charles",male,29.3,0,0,W./C. 89813,0.2502,,S
+162,0,3,"Parker, Mr. Harold",male,21.4,0,0,STON/O 821685,10.0781,,S
+163,0,1,"Walker, Mr. Frederick",male,50.2,0,1,PC 462607,68.6396,B35,S
+164,1,3,"O'Brien, Mme. Alice",female,21.1,0,0,STON/O 294916,4.5332,,S
+165,0,1,"Brown, Mr. Ivan",male,,0,0,STON/O 837433,64.2184,,C
+166,0,2,"Allen, Mr. Patrick",male,44.8,1,0,S.O.C. 503514,9.2503,,C
+167,0,2,"Moore, Mr. Ivan",male,23.9,0,0,A/5 679428,10.2221,,S
+168,0,3,"Campbell, Mr. George",male,16.6,1,0,C.A. 604178,10.8762,,S
+169,0,3,"Palsson, Mr. Lars",male,,0,1,C.A. 149557,14.7605,,S
+170,0,3,"Romano, Mr. George",male,19.3,0,1,C.A. 115675,18.6643,,S
+171,0,3,"Andersson, Mr. Arthur",male,,0,0,A/5 196440,6.6218,G51,S
+172,0,2,"Thomas, Master Daniel",male,11.3,0,0,A/5 480776,11.7827,E126,S
+173,0,3,"Nilsson, Mr. Mohamed",male,,0,1,C.A. 840503,7.9724,,S
+174,1,1,"Palsson, Mr. Joseph",male,55.8,0,0,STON/O 667371,0,,S
+175,1,1,"Nilsson, Mr. Olof",male,,0,0,STON/O 589861,59.1224,A105,S
+176,1,2,"Carter, Miss Elizabeth",female,28.1,0,0,C.A. 811074,32.2694,,S
+177,0,1,"Davis, Mr. Ernest",male,32.1,0,0,C.A. 788842,90.1163,A116,S
+178,0,3,"Roberts, Master Edward",male,10.5,1,1,S.O.C. 664508,3.7737,,C
+179,0,3,"Kelly, Mr. Ali",male,,0,0,W./C. 540403,13.018,,S
+180,1,1,"Lewis, Mlle. Anna",female,44.5,0,0,W./C. 710083,96.6549,A148,S
+181,1,3,"Evans, Mr. Charles",male,32.9,0,0,W./C. 812739,6.1635,,S
+182,0,3,"Holm, Master Henry",male,6.3,0,0,W./C. 298368,6.5596,,S
+183,1,2,"Colombo, Miss Margaret",female,41.2,2,0,STON/O 1708,30.5527,,C
+184,0,3,"Eriksson, Mr. Daniel",male,24.5,0,2,A/5 55302,6.6045,,S
+185,1,3,"Carter, Mrs. Helen",female,30.2,0,0,PC 857800,17.2067,,S
+186,0,1,"Stewart, Mr. George",male,56.4,1,0,A/5 673741,102.1878,A43,S
+187,0,3,"Ricci, Mr. Oscar",male,,0,0,W./C. 130139,9.8769,,S
+188,1,3,"Turner, Mr. Daniel",male,13.9,1,0,W./C. 889217,5.9798,,S
+189,0,3,"Roberts, Mr. Peter",male,33.9,0,0,379638,13.8279,,S
+190,0,3,"Taylor, Master Albert",male,1.4,0,0,995763,11.4523,,S
+191,1,2,"Allen, Miss Elise",female,18.5,0,0,A/5 848312,24.9825,,C
+192,0,3,"Roberts, Mr. Anton",male,32.4,0,0,STON/O 643039,6.6657,,C
+193,1,1,"Johansson, Miss Alice",female,33.5,1,0,A/5 390933,128.7015,A8,S
+194,0,2,"Fischer, Mr. Giuseppe",male,42.5,0,0,S.O.C. 175987,14.8279,E30,S
+195,0,3,"Eriksson, Mr. Patrick",male,30.7,0,2,W./C. 38081,0,,S
+196,0,2,"Petersen, Master Daniel",male,9.6,0,0,S.O.C. 49159,12.7777,,S
+197,0,3,"Colombo, Mr. David",male,28.9,0,0,STON/O 387162,16.1339,,S
+198,0,3,"Gustafsson, Mr. Patrick",male,11.3,1,0,PC 2533,8.1656,,S
+199,0,3,"Anderson, Mr. Patrick",male,,0,0,967026,11.1224,,C
+200,1,2,"Holm, Mrs. Johanna",female,49.2,0,0,A/5 249273,14.9493,,S
+201,0,3,"Green, Mr. Samuel",male,43.8,1,0,173359,5.8749,,S
+202,0,3,"Stewart, Mr. Edward",male,,1,0,W./C. 899182,11.3527,,S
+203,0,1,"Wright, Mr. Richard",male,29.1,1,0,STON/O 107857,104.8056,,S
+204,0,1,"Lindqvist, Mrs. Catherine",female,28.2,0,0,W./C. 79629,37.9794,A51,C
+205,0,2,"Ferrari, Mr. Alfred",male,39.5,1,0,STON/O 717400,15.1109,,S
+206,0,3,"Turner, Mr. Joseph",male,4.3,0,0,STON/O 144902,10.0721,,S
+207,0,3,"Hansen, Master Ivan",male,5.3,0,0,S.O.C. 527797,8.2733,G57,S
+208,0,3,"Mitchell, Mr. Lars",male,,0,0,PC 560614,13.5754,,Q
+209,1,1,"Berg, Mlle. Rosa",female,52.3,0,0,W./C. 774959,14.5585,,Q
+210,1,1,"Scott, Mrs. Hulda",female,,1,3,S.O.C. 325065,85.0176,B57,S
+211,0,3,"Wright, Mr. Robert",male,,1,0,155887,11.2417,,Q
+212,0,3,"Holm, Mrs. Elizabeth",female,20.4,4,0,STON/O 831307,13.7763,,S
+213,1,2,"Carter, Miss Selma",female,33.8,1,0,A/5 765234,11.0375,E147,S
+214,1,3,"Carter, Mrs. Selma",female,34.3,0,0,PC 336039,13.5625,,C
+215,1,1,"Campbell, Mrs. Maria",female,36.1,1,0,405684,45.1833,A43,C
+216,0,3,"Carter, Master George",male,1.5,1,0,PC 274812,11.8735,,S
+217,0,3,"Mueller, Mr. Charles",male,23.8,0,0,S.O.C. 933973,8.4808,,Q
+218,0,2,"Edwards, Mr. Ivan",male,31.3,0,0,S.O.C. 881651,16.6574,C76,C
+219,1,3,"Collins, Mr. Frank",male,,0,0,W./C. 417774,10.0952,,C
+220,0,2,"Petersen, Dr. Ernest",male,40.3,0,1,S.O.C. 65633,22.9783,,S
+221,1,1,"Mitchell, Mme. Bridget",female,52.0,0,0,W./C. 982846,17.8151,A122,S
+222,1,2,"Hall, Ms. Hulda",female,30.3,5,3,W./C. 203087,13.845,D21,Q
+223,1,2,"O'Brien, Miss Clara",female,,2,0,STON/O 584390,12.8997,,S
+224,0,3,"White, Miss Johanna",female,30.3,0,0,W./C. 986294,11.9096,,C
+225,0,3,"Schmidt, Mrs. Sarah",female,27.8,0,0,STON/O 151840,4.4349,,S
+226,1,3,"Petersen, Ms. Helen",female,14.8,1,0,PC 884788,2.2928,,C
+227,1,1,"Palsson, Mrs. Clara",female,41.0,0,0,W./C. 427949,76.16,,C
+228,0,3,"Brown, Mr. Johan",male,8.1,1,0,262609,11.576,,S
+229,0,2,"Roberts, Mr. Edward",male,30.7,0,0,W./C. 498635,12.0703,,C
+230,1,3,"Nelson, Mrs. Agnes",female,,0,0,PC 684238,7.5915,,S
+231,1,3,"Johnson, Miss Catherine",female,6.4,1,0,PC 445393,2.4675,,C
+232,0,2,"Holm, Master Anders",male,0.6,5,3,W./C. 393408,7.5657,,S
+233,0,3,"Campbell, Rev. David",male,19.9,3,0,A/5 158212,6.3149,,C
+234,0,3,"Fischer, Mr. Robert",male,,0,0,STON/O 773519,9.598,G147,C
+235,1,2,"Nilsson, Miss Sofia",female,40.8,1,0,494649,4.177,D144,C
+236,1,1,"Carter, Mrs. Elizabeth",female,32.6,0,0,PC 487288,145.9793,,S
+237,0,3,"Scott, Mr. Henry",male,31.6,0,0,W./C. 159102,6.3738,,S
+238,0,2,"Hill, Mr. Nils",male,15.9,0,0,475012,21.1008,,C
+239,1,1,"Lewis, Miss Fatima",female,31.8,4,0,560711,49.7614,A4,C
+240,1,3,"Turner, Mr. James",male,31.2,0,0,PC 176133,6.9802,,S
+241,0,3,"Walker, Mr. Anders",male,32.7,0,2,W./C. 423986,7.2603,E34,S
+242,1,1,"Phillips, Mr. William",male,28.5,0,0,W./C. 21700,42.4747,A107,S
+243,0,1,"Johnson, Mr. Frank",male,30.7,0,0,A/5 440170,29.8953,,S
+244,1,3,"Green, Mr. George",male,38.2,0,0,A/5 42319,0,,Q
+245,0,3,"White, Mr. James",male,,0,0,818392,2.0037,,S
+246,1,1,"Wright, Mrs. Annie",female,,1,0,C.A. 328897,75.2866,A25,C
+247,1,3,"Ricci, Mr. Arthur",male,,0,0,PC 855551,8.6476,,S
+248,1,3,"King, Miss Bridget",female,29.1,1,0,W./C. 168138,18.749,,S
+249,0,2,"Lewis, Mr. Hassan",male,43.3,0,2,STON/O 49205,33.4486,E135,C
+250,0,3,"Martin, Mr. Alfred",male,30.7,1,0,C.A. 710147,8.2112,,C
+251,0,3,"Fischer, Rev. Johan",male,,0,0,A/5 347968,7.7984,,S
+252,0,1,"Ricci, Mr. Patrick",male,,0,1,STON/O 332414,114.4616,,S
+253,1,2,"Stewart, Master Charles",male,,0,0,STON/O 997519,27.9597,,C
+254,1,3,"Esposito, Miss Fatima",female,17.8,0,0,358938,14.1556,,S
+255,0,3,"King, Mr. George",male,32.2,0,0,A/5 197653,2.5885,,C
+256,1,1,"Palsson, Mrs. Maria",female,28.0,0,2,STON/O 691441,35.6298,B35,Q
+257,1,1,"Mueller, Miss Bridget",female,,1,2,C.A. 607658,113.9277,B83,S
+258,1,2,"Holm, Mrs. Fatima",female,,4,0,A/5 145892,36.3034,,S
+259,0,3,"Nelson, Mr. David",male,19.1,0,0,C.A. 682664,7.0857,,S
+260,0,3,"Palsson, Mr. Walter",male,34.7,1,0,549122,6.1788,,S
+261,1,1,"Phillips, Capt. Arthur",male,59.4,0,0,PC 854568,106.6229,B144,C
+262,0,3,"Wilson, Mr. Peter",male,,0,2,C.A. 328841,11.6247,,S
+263,1,3,"Petersen, Ms. Emily",female,24.3,0,0,W./C. 761127,14.0691,,S
+264,0,1,"Evans, Mr. Harold",male,37.8,0,0,PC 6919,49.4977,A83,S
+265,0,3,"Nilsson, Mr. Richard",male,38.8,1,0,A/5 546895,15.3949,,S
+266,1,1,"Collins, Mr. Alfred",male,45.9,1,0,S.O.C. 864699,80.7763,A115,S
+267,1,3,"Kelly, Miss Anna",female,10.5,1,0,PC 567479,9.8179,,C
+268,0,3,"Scott, Dr. Peter",male,22.8,0,0,W./C. 565107,3.1309,,S
+269,1,1,"Rossi, Miss Ellen",female,36.5,2,0,A/5 25906,45.2593,A46,C
+270,0,3,"Romano, Mr. Michael",male,27.3,0,0,C.A. 125052,3.0098,,C
+271,1,3,"Stewart, Mrs. Johanna",female,21.9,0,2,STON/O 415306,10.5477,,S
+272,0,3,"Hall, Mme. Jane",female,22.8,1,3,W./C. 765752,2.4858,G37,S
+273,0,1,"Johansson, Mr. Charles",male,15.8,1,1,A/5 169772,102.3269,A47,S
+274,0,3,"Taylor, Mr. Luigi",male,37.7,0,0,C.A. 609798,5.5326,,S
+275,0,1,"Sullivan, Mr. David",male,40.9,0,0,S.O.C. 595397,57.014,A81,S
+276,1,1,"Sullivan, Mrs. Clara",female,,0,0,PC 511626,106.2404,A21,C
+277,0,3,"Taylor, Mr. Michael",male,40.2,0,1,S.O.C. 425814,3.8961,,S
+278,0,1,"Allen, Mr. Ivan",male,43.4,1,0,STON/O 526465,147.8311,A94,S
+279,0,3,"Walker, Miss Selma",female,35.5,0,3,C.A. 768562,20.9988,,S
+280,1,1,"Adams, Mr. Ernest",male,43.1,2,2,681027,41.6922,B134,S
+281,1,2,"Hansen, Mrs. Hulda",female,19.2,0,0,A/5 542455,4.3994,,C
+282,1,2,"Walker, Miss Mary",female,31.5,0,0,A/5 380818,31.9273,,C
+283,0,3,"Mueller, Mr. Edward",male,12.8,0,0,A/5 602344,6.1021,,S
+284,1,3,"Hill, Mrs. Alice",female,3.1,0,1,C.A. 694889,17.3848,,Q
+285,0,1,"Gustafsson, Mr. Lars",male,46.2,0,0,PC 176868,8.7627,,S
+286,0,2,"Williams, Mr. Harold",male,37.5,0,0,187040,10.8514,,S
+287,1,1,"Lewis, Mrs. Margaret",female,,0,0,W./C. 712521,51.2417,A136,S
+288,0,3,"Martin, Mr. Walter",male,15.2,0,1,W./C. 88889,7.8769,,S
+289,0,3,"Hansen, Miss Margaret",female,45.0,1,0,PC 112760,14.0894,,C
+290,0,2,"Gustafsson, Master Karl",male,8.0,0,0,STON/O 267105,31.9989,,S
+291,1,3,"Romano, Mr. Edward",male,29.4,0,1,W./C. 578321,9.2793,,S
+292,0,1,"Esposito, Master Charles",male,,0,0,A/5 389848,89.7236,A134,S
+293,0,3,"Ricci, Mr. Albert",male,26.3,1,2,S.O.C. 300899,12.9781,,S
+294,1,3,"Young, Mrs. Sofia",female,41.5,0,0,C.A. 415337,7.2296,G18,Q
+295,0,3,"Evans, Mrs. Hulda",female,28.7,4,0,STON/O 603833,13.1004,,S
+296,1,3,"Phillips, Col. Johan",male,25.2,4,0,W./C. 256090,10.5984,,S
+297,1,3,"Carter, Mr. Henry",male,0.5,0,0,PC 542593,2.4265,,S
+298,1,2,"Esposito, Lady Elise",female,26.5,0,0,A/5 994125,19.4427,,C
+299,1,1,"Turner, Mr. Samuel",male,,0,1,965887,0,B127,S
+300,1,3,"O'Brien, Mr. Lars",male,46.2,1,0,W./C. 961502,9.0208,,S
+301,0,3,"Jones, Mr. Anton",male,13.0,0,3,C.A. 544377,14.715,,S
+302,0,1,"Campbell, Mr. David",male,39.2,3,0,A/5 523998,111.5903,A96,S
+303,0,2,"Martin, Mr. Giuseppe",male,34.2,1,0,W./C. 775417,7.9967,C46,S
+304,1,1,"Schmidt, Miss Elise",female,25.6,0,0,226933,60.2807,,S
+305,0,3,"Phillips, Mr. Ernest",male,17.1,0,0,S.O.C. 604869,12.448,,S
+306,0,3,"Romano, Mr. Johan",male,,0,0,C.A. 152884,14.8391,,S
+307,0,3,"Mitchell, Mr. Charles",male,14.5,0,0,S.O.C. 676958,1.7199,,Q
+308,0,3,"Williams, Mr. Arthur",male,37.8,0,0,C.A. 735733,9.9944,,S
+309,1,3,"Moore, Mr. Karl",male,18.1,0,0,STON/O 325398,11.0579,,S
+310,1,3,"Kelly, Rev. Walter",male,,0,1,PC 576191,18.1101,,Q
+311,0,3,"Murphy, Mr. Giuseppe",male,,0,0,464324,8.1669,,S
+312,1,3,"Johnson, Miss Jane",female,34.6,0,0,PC 10576,10.8902,,C
+313,0,3,"Young, Mr. Anton",male,7.2,0,1,A/5 276754,16.1561,,C
+314,1,3,"Parker, Miss Sofia",female,31.7,1,0,PC 116717,5.4766,,S
+315,1,1,"Lee, Mr. Ivan",male,27.4,0,0,245119,85.8127,A80,C
+316,0,3,"Hall, Mr. William",male,25.9,1,0,STON/O 191425,13.4098,,C
+317,1,1,"Turner, Mme. Fatima",female,61.5,0,0,W./C. 99524,0,B80,Q
+318,1,1,"Phillips, Miss Elise",female,35.5,0,0,906610,26.1862,A84,S
+319,0,3,"Davis, Mr. Patrick",male,1.7,1,0,A/5 390439,10.4927,,S
+320,1,2,"Allen, Mrs. Anna",female,22.5,1,0,A/5 333125,37.5118,,C
+321,0,2,"Phillips, Mr. Walter",male,,0,0,PC 570097,17.9748,,S
+322,0,1,"Young, Rev. Daniel",male,45.6,0,0,814608,107.7027,,S
+323,0,1,"Thomas, Mr. Hassan",male,28.5,0,0,S.O.C. 162618,70.4022,,S
+324,0,3,"Lewis, Mr. Henry",male,29.7,0,0,C.A. 877923,10.4645,,S
+325,1,3,"Taylor, Mr. Samuel",male,37.8,2,1,STON/O 840930,6.5239,,S
+326,0,3,"Parker, Miss Amelia",female,23.1,0,0,S.O.C. 102836,0.5632,,S
+327,0,2,"Wright, Mr. Giuseppe",male,14.5,1,0,C.A. 482003,14.0847,,S
+328,1,1,"Young, Mrs. Johanna",female,17.4,1,0,PC 886893,25.2946,B111,C
+329,0,2,"Phillips, Master Harold",male,6.6,3,0,299301,10.0458,,S
+330,0,2,"Evans, Master John",male,,0,0,S.O.C. 163230,13.1652,D92,S
+331,1,2,"Jackson, Miss Sarah",female,23.6,0,0,STON/O 182301,17.0557,,C
+332,1,3,"Hansen, Mrs. Sofia",female,41.1,0,1,STON/O 976433,12.9544,,C
+333,1,1,"Hansen, Miss Mary",female,29.6,0,0,C.A. 232522,74.6459,B101,Q
+334,1,3,"Holm, Mr. Anton",male,19.1,1,0,PC 90211,14.8704,,S
+335,1,3,"Green, Miss Ellen",female,37.2,0,0,STON/O 340121,9.8881,,S
+336,1,1,"Brown, Mr. Frederick",male,45.4,1,1,S.O.C. 153901,112.4352,A52,S
+337,1,1,"Hall, Mrs. Hilma",female,,1,0,C.A. 844349,113.4795,A138,S
+338,0,3,"Hall, Miss Selma",female,32.0,0,0,C.A. 553388,12.9421,,C
+339,0,3,"Parker, Mr. James",male,26.6,2,0,21005,7.265,,Q
+340,0,3,"Jackson, Miss Helen",female,45.0,0,0,C.A. 23532,20.9509,,S
+341,0,3,"Roberts, Mr. Walter",male,,4,0,657190,12.7936,,S
+342,0,3,"Larsson, Mrs. Sarah",female,,0,0,STON/O 547012,16.6746,,S
+343,0,1,"Lewis, Mr. Ali",male,36.0,0,0,W./C. 213137,102.3498,,S
+344,0,1,"Young, Miss Catherine",female,32.2,0,2,194079,46.0816,,C
+345,0,3,"Evans, Mr. Olof",male,43.7,0,0,800484,16.8997,,S
+346,1,3,"Mueller, Mr. Charles",male,23.8,1,0,C.A. 393124,11.9952,,S
+347,0,1,"Carter, Col. Daniel",male,50.9,5,0,186679,184.5059,,S
+348,0,2,"Hansen, Master Karl",male,5.8,2,0,S.O.C. 551744,7.1199,,S
+349,0,1,"Turner, Rev. William",male,24.5,0,0,C.A. 52690,119.7667,A102,C
+350,0,3,"Wilson, Mr. Peter",male,34.2,0,0,S.O.C. 119669,6.825,,S
+351,0,3,"Wright, Mr. David",male,41.9,1,0,PC 726318,3.5684,,S
+352,1,1,"Eriksson, Mrs. Lena",female,34.9,4,0,A/5 398073,17.8637,A44,Q
+353,1,3,"Wilson, Mrs. Rosa",female,18.7,0,0,943189,17.9637,,S
+354,0,3,"Smith, Mr. Erik",male,18.0,0,0,STON/O 84262,10.1435,,S
+355,0,3,"Hall, Mr. Frank",male,21.7,0,0,S.O.C. 313938,12.2775,,S
+356,1,1,"Wright, Miss Jane",female,,1,0,98649,84.0988,,C
+357,1,3,"Evans, Mrs. Helen",female,16.2,0,0,A/5 642784,16.0782,,S
+358,1,1,"Edwards, Mlle. Amelia",female,45.6,1,0,S.O.C. 654518,67.1971,B128,S
+359,0,1,"Brown, Mr. Frederick",male,45.0,1,0,A/5 839403,49.0013,A144,C
+360,0,1,"Murphy, Master Michael",male,7.9,1,0,PC 358943,52.5641,B8,C
+361,1,1,"Jones, Ms. Helen",female,23.3,1,0,PC 485935,86.5185,,S
+362,1,3,"Williams, Miss Hilma",female,17.9,1,0,A/5 295083,1.7621,,S
+363,0,2,"White, Mr. Ali",male,,1,0,PC 745321,30.133,,S
+364,1,2,"Petersen, Mrs. Jane",female,32.0,1,2,STON/O 531573,31.3403,,S
+365,0,3,"Martin, Mrs. Fatima",female,,2,0,A/5 216154,10.8957,,S
+366,1,3,"Jackson, Mr. William",male,28.6,1,0,606615,8.504,,S
+367,1,1,"Ricci, Mr. Ivan",male,39.0,0,2,S.O.C. 540031,103.1812,B90,S
+368,1,2,"Taylor, Mrs. Hulda",female,39.7,0,0,C.A. 53906,12.1861,C23,S
+369,0,1,"Murphy, Mr. Olof",male,46.5,1,0,W./C. 802561,143.874,A24,C
+370,0,3,"Carter, Mr. Nils",male,31.1,0,0,C.A. 347373,7.6457,,C
+371,0,2,"King, Mr. Walter",male,22.4,0,0,C.A. 836461,30.6452,E19,C
+372,0,3,"Young, Mr. Hassan",male,,0,0,W./C. 728774,2.6344,,C
+373,0,3,"Schmidt, Mr. Henry",male,15.5,0,0,862953,5.9609,,S
+374,0,3,"Anderson, Mr. David",male,27.9,1,2,W./C. 668033,13.0885,,S
+375,0,2,"O'Brien, Mr. Frank",male,14.4,1,0,STON/O 753658,29.132,C131,S
+376,1,1,"Smith, Major Luigi",male,38.8,1,0,W./C. 296917,99.4671,,S
+377,0,2,"Wright, Mr. Ivan",male,24.5,0,0,PC 881764,12.8403,,S
+378,1,1,"Walker, Mr. Erik",male,44.9,0,0,STON/O 937989,93.1924,A117,S
+379,0,3,"Smith, Mr. Albert",male,11.8,1,0,S.O.C. 283329,4.6757,,Q
+380,1,3,"Moore, Mme. Helen",female,31.7,1,4,W./C. 817704,8.8914,,S
+381,0,1,"Murphy, Mr. Henry",male,54.2,1,0,492644,0,A108,S
+382,0,3,"Campbell, Mr. Ali",male,31.2,0,0,689201,19.0799,,S
+383,0,1,"Evans, Mr. Daniel",male,38.7,0,0,S.O.C. 184095,135.3821,,S
+384,1,1,"Jones, Miss Alice",female,29.5,0,0,W./C. 162638,114.9807,A61,S
+385,0,3,"Campbell, Mr. Walter",male,10.8,0,0,STON/O 500365,7.3739,,S
+386,1,2,"Rossi, Miss Catherine",female,45.7,2,0,C.A. 332023,34.7203,E91,Q
+387,1,2,"Martin, Mrs. Maria",female,26.4,0,0,C.A. 786478,20.7691,,S
+388,1,3,"Thomas, Miss Mary",female,39.9,0,0,STON/O 369591,10.7794,,S
+389,1,1,"Clark, Mrs. Clara",female,49.6,0,1,A/5 395220,32.3861,A29,S
+390,0,2,"Evans, Dr. Nils",male,12.2,1,0,W./C. 340113,19.1972,,S
+391,1,2,"Ricci, Mrs. Clara",female,47.4,4,0,STON/O 188110,17.075,,S
+392,0,3,"Taylor, Mr. Michael",male,21.2,1,1,941061,2.7274,E100,S
+393,0,3,"Schmidt, Miss Johanna",female,25.2,0,0,W./C. 824532,13.2362,,S
+394,0,3,"Stewart, Mr. Walter",male,28.1,0,2,384102,0,,S
+395,0,3,"Scott, Major William",male,19.5,0,0,C.A. 377712,0,,S
+396,0,1,"Thomas, Mr. Patrick",male,42.1,0,0,W./C. 852211,0,A87,C
+397,0,1,"Allen, Mr. Anders",male,52.4,0,0,C.A. 149468,72.1711,,S
+398,1,1,"Martin, Dr. Thomas",male,40.2,0,0,W./C. 858179,116.8185,,S
+399,0,3,"Walker, Mr. Karl",male,32.3,4,0,622894,10.8361,,C
+400,1,1,"Davis, Dr. Patrick",male,43.8,1,0,STON/O 816437,125.0803,A46,Q
+401,0,3,"Adams, Mr. Lars",male,42.2,0,0,A/5 984658,13.5015,,S
+402,0,3,"Smith, Mr. Richard",male,38.6,0,4,649985,4.5292,,S
+403,1,3,"Allen, Mrs. Ellen",female,37.9,4,0,A/5 168520,9.286,,S
+404,0,2,"Wilson, Mr. Nils",male,,0,1,STON/O 540915,17.397,C114,S
+405,0,2,"White, Mr. David",male,43.4,1,0,A/5 78101,29.4552,,S
+406,0,3,"Petersen, Mr. Nils",male,22.3,4,0,A/5 34653,3.0566,,S
+407,1,1,"Carter, Miss Alice",female,,0,1,C.A. 642233,123.5718,A23,S
+408,1,3,"Evans, Miss Helen",female,17.7,0,1,A/5 344194,6.7519,,Q
+409,1,3,"Esposito, Mrs. Anna",female,27.8,0,0,STON/O 503550,12.8302,,S
+410,1,1,"Lewis, Lady Bridget",female,22.8,0,5,504088,68.4248,B150,S
+411,1,2,"Petersen, Mrs. Agnes",female,24.8,1,0,C.A. 75132,8.5155,,S
+412,0,3,"Moore, Miss Hulda",female,35.1,0,2,S.O.C. 992242,14.0164,,S
+413,0,3,"Adams, Mr. Luigi",male,19.9,0,0,C.A. 502736,9.3384,,S
+414,1,3,"Andersson, Miss Sarah",female,8.3,0,0,STON/O 526808,7.4774,,S
+415,0,3,"Colombo, Mr. Henry",male,24.1,0,0,115677,11.2438,,S
+416,1,1,"Lewis, Mme. Bridget",female,45.0,0,0,306677,83.1548,,C
+417,0,3,"Ricci, Mr. David",male,27.0,0,2,PC 181079,10.8758,,S
+418,0,3,"Young, Mr. Arthur",male,18.0,0,3,W./C. 743508,7.397,,S
+419,1,1,"Adams, Mr. Michael",male,23.4,0,0,PC 156130,45.2229,A32,Q
+420,1,2,"Allen, Dr. Nils",male,38.9,1,3,PC 679684,16.8688,,Q
+421,0,3,"Ricci, Mr. Giuseppe",male,14.1,0,0,147195,8.9104,G57,S
+422,0,1,"Evans, Mr. Mohamed",male,34.6,0,1,C.A. 705179,185.3038,A82,S
+423,0,3,"Andersson, Mr. Karl",male,17.8,0,0,PC 324050,20.0816,,C
+424,1,2,"Andersson, Mrs. Jane",female,27.1,0,1,S.O.C. 91259,25.2673,,S
+425,1,2,"Gustafsson, Mrs. Agnes",female,36.7,0,0,STON/O 745747,0,,C
+426,0,2,"Stewart, Rev. Richard",male,20.8,1,0,W./C. 3565,24.7917,,S
+427,1,1,"Turner, Miss Alice",female,48.4,1,0,628983,78.53,A122,Q
+428,0,3,"Young, Rev. John",male,11.8,0,0,C.A. 143079,8.9703,,S
+429,0,3,"Hill, Mr. Henry",male,27.6,0,0,PC 915822,6.0983,,S
+430,0,3,"Johnson, Master Walter",male,4.3,1,0,A/5 108392,18.8313,,S
+431,0,3,"White, Miss Lena",female,29.3,0,0,PC 327708,8.7467,,S
+432,1,2,"Stewart, Mrs. Maria",female,32.8,1,0,A/5 323361,13.4837,C21,S
+433,1,3,"Davis, Master Lars",male,0.9,0,0,STON/O 125698,11.2484,,S
+434,0,1,"Hill, Dr. Mohamed",male,38.1,0,0,C.A. 988596,70.9851,B62,S
+435,1,1,"Scott, Mrs. Johanna",female,,0,0,761583,131.8926,A130,C
+436,1,3,"Hill, Lady Kristina",female,,5,0,S.O.C. 239607,2.9229,,S
+437,0,3,"Davis, Mr. Peter",male,34.3,0,0,STON/O 630554,9.3388,,S
+438,1,2,"Esposito, Mrs. Rosa",female,,0,0,C.A. 516530,4.8148,,S
+439,1,3,"Lee, Mrs. Agnes",female,29.7,0,0,A/5 624861,8.0984,,S
+440,0,1,"Lindqvist, Mr. Mohamed",male,25.3,5,0,A/5 806305,0,A65,S
+441,1,1,"Thomas, Mrs. Hilma",female,47.4,0,0,PC 653179,84.2037,,C
+442,0,3,"Fischer, Mr. Nils",male,24.3,1,0,W./C. 34133,14.5758,,C
+443,0,1,"Jones, Mr. Olof",male,28.8,1,0,STON/O 142021,21.4211,A125,C
+444,0,3,"Esposito, Mr. Ivan",male,26.9,0,0,STON/O 647908,11.4084,,C
+445,0,2,"Johansson, Rev. Robert",male,,0,1,C.A. 358833,12.267,,S
+446,1,1,"Thomas, Mr. Richard",male,,0,0,S.O.C. 342958,108.8379,B109,S
+447,0,3,"O'Brien, Mr. Mohamed",male,14.9,1,0,C.A. 216910,14.1457,,S
+448,0,3,"Green, Major Ernest",male,35.1,1,0,PC 279035,2.7988,G103,C
+449,0,3,"Larsson, Mrs. Hulda",female,13.7,0,0,684185,7.5056,,S
+450,1,2,"Colombo, Mrs. Bridget",female,10.3,0,0,A/5 605864,13.9265,,S
+451,1,3,"Rossi, Miss Sofia",female,,1,0,A/5 382969,6.3949,,C
+452,0,3,"Gustafsson, Mr. Henry",male,26.7,0,0,C.A. 631437,10.3212,,S
+453,0,3,"Jones, Mr. Anton",male,32.4,0,0,W./C. 843570,8.9019,,S
+454,1,3,"Stewart, Mrs. Elizabeth",female,,1,0,PC 705299,16.2288,,S
+455,1,3,"Weber, Miss Margaret",female,,0,1,W./C. 977806,4.2167,,S
+456,0,3,"Roberts, Master Harold",male,,0,0,A/5 288883,9.0743,,S
+457,0,3,"Andersson, Mr. Edward",male,25.2,1,0,STON/O 751435,14.0323,,S
+458,1,3,"Wilson, Miss Hilma",female,26.8,0,0,C.A. 381481,6.408,,S
+459,0,3,"Holm, Dr. James",male,,2,0,W./C. 794423,10.3135,,Q
+460,0,3,"Evans, Miss Bridget",female,,1,2,STON/O 773739,13.4223,,C
+461,0,3,"Campbell, Mrs. Clara",female,16.9,1,0,STON/O 729980,15.4449,E48,S
+462,0,3,"Moore, Mr. Richard",male,25.0,1,0,A/5 889102,17.9064,,S
+463,0,3,"Kelly, Mr. Robert",male,28.3,0,1,W./C. 928299,14.9066,,S
+464,0,1,"Ferrari, Dr. Samuel",male,37.8,0,0,PC 157501,56.8115,A44,Q
+465,1,1,"Fischer, Miss Annie",female,38.2,1,1,PC 783702,54.6698,A111,C
+466,1,3,"Hill, Mrs. Kristina",female,30.0,0,0,A/5 388593,13.2861,,S
+467,0,1,"Berg, Mr. Karl",male,39.2,0,0,PC 977292,49.3397,A12,S
+468,0,3,"Davis, Mr. Ernest",male,24.2,2,1,A/5 95002,15.9065,,S
+469,1,1,"Evans, Mr. Robert",male,48.8,1,0,W./C. 972733,65.416,A112,C
+470,1,2,"Ricci, Miss Catherine",female,34.3,0,0,C.A. 490824,25.8101,,Q
+471,0,3,"Fischer, Mr. Luigi",male,23.9,0,0,PC 190430,7.2204,,C
+472,0,3,"Smith, Mr. Frank",male,15.6,0,1,C.A. 99886,7.7673,,S
+473,1,3,"Lee, Ms. Hulda",female,,0,0,W./C. 743084,7.0389,,S
+474,1,1,"Lewis, Mrs. Annie",female,28.9,0,0,PC 837917,94.3973,,S
+475,0,2,"Adams, Mr. Karl",male,31.3,1,0,W./C. 686836,24.7713,,C
+476,0,3,"Petersen, Miss Julia",female,31.9,0,2,STON/O 282521,5.162,,C
+477,0,3,"Ferrari, Mr. William",male,21.0,0,0,STON/O 553891,5.8132,,S
+478,0,3,"Stewart, Mr. Robert",male,,0,0,578759,5.5662,,S
+479,1,1,"Nilsson, Master Giuseppe",male,1.6,0,0,C.A. 486363,90.8669,A107,C
+480,0,2,"Campbell, Mr. Olof",male,35.7,2,1,A/5 195078,45.0229,,S
+481,0,2,"Mueller, Mr. James",male,43.4,0,0,C.A. 632124,18.7194,,S
+482,0,3,"Lewis, Mrs. Amelia",female,16.6,0,1,C.A. 198364,12.1674,,S
+483,0,2,"Ferrari, Mr. Frederick",male,24.7,0,0,A/5 775668,12.4377,,C
+484,0,3,"Johnson, Mr. Karl",male,0.5,1,0,STON/O 890838,3.4285,,Q
+485,0,1,"Schmidt, Col. Hassan",male,40.4,0,0,S.O.C. 332192,50.1661,,C
+486,0,1,"Williams, Mr. Olof",male,36.9,1,0,STON/O 244377,26.8176,,Q
+487,1,3,"Berg, Miss Jane",female,,1,0,C.A. 378755,9.6808,,C
+488,0,3,"Lewis, Mr. Charles",male,31.5,1,2,STON/O 319402,14.8411,,S
+489,0,3,"Weber, Mr. Arthur",male,34.8,0,0,A/5 510990,12.0666,,S
+490,0,2,"Lee, Dr. Daniel",male,39.6,0,1,112035,15.2258,,S
+491,0,3,"Clark, Mr. Johan",male,,2,0,PC 743563,4.4591,,S
+492,1,3,"Palsson, Mr. Frederick",male,29.3,0,1,STON/O 358900,9.2984,,S
+493,0,2,"Mitchell, Mr. Anders",male,36.0,0,2,STON/O 999077,30.6731,,S
+494,0,1,"O'Brien, Mr. Henry",male,22.9,1,0,STON/O 797070,168.0233,B15,Q
+495,0,3,"Stewart, Mrs. Jane",female,30.2,0,0,W./C. 294371,15.5594,,S
+496,0,3,"Johansson, Miss Selma",female,,1,0,A/5 924768,5.972,,S
+497,1,2,"Edwards, Miss Catherine",female,21.4,0,0,30246,19.366,,S
+498,1,2,"White, Mlle. Bridget",female,34.2,0,0,W./C. 683583,13.4931,,S
+499,0,3,"Mitchell, Master Patrick",male,4.3,1,0,C.A. 147770,8.655,,S
+500,1,3,"Andersson, Mrs. Margaret",female,,0,0,A/5 500387,4.0962,,S
+501,0,3,"Fischer, Rev. Karl",male,40.3,3,0,STON/O 864829,9.8325,,S
+502,0,3,"Clark, Rev. Johan",male,22.5,0,0,631823,10.3558,,S
+503,0,2,"Petersen, Mr. Edward",male,12.4,0,0,983327,21.5632,,C
+504,1,1,"Thomas, Miss Margaret",female,,0,0,S.O.C. 475348,136.5019,B34,C
+505,0,3,"Kelly, Mr. Olof",male,14.8,0,0,STON/O 245131,13.6849,G114,C
+506,0,3,"Murphy, Miss Hulda",female,19.7,0,0,A/5 649758,1.8712,,S
+507,1,3,"Williams, Mr. Ivan",male,20.6,0,1,W./C. 931774,8.1543,,S
+508,0,3,"Palsson, Mr. Alfred",male,23.0,0,0,121213,16.1963,,S
+509,0,3,"Kelly, Mr. Arthur",male,23.4,1,0,336587,16.6116,,Q
+510,0,3,"Fischer, Mr. Ali",male,41.5,0,2,PC 64577,7.3581,,S
+511,1,3,"Martin, Mme. Elise",female,36.5,0,1,PC 596848,8.2559,,S
+512,0,3,"Andersson, Mr. Patrick",male,,0,0,W./C. 488222,11.1576,,S
+513,1,3,"Phillips, Mr. Lars",male,,0,0,C.A. 224088,4.8601,G137,S
+514,1,2,"Evans, Mr. Robert",male,,0,0,W./C. 334765,13.9066,,Q
+515,0,3,"Kelly, Mrs. Sarah",female,11.9,0,0,C.A. 968057,11.6904,F2,C
+516,0,3,"Moore, Master Erik",male,9.3,0,0,W./C. 856697,6.4687,,C
+517,0,3,"Petersen, Mr. James",male,,0,0,796262,3.4194,,Q
+518,0,2,"Carter, Master Richard",male,7.2,0,0,C.A. 742309,19.0591,,S
+519,0,1,"Wright, Mr. Arthur",male,39.1,0,0,PC 979912,53.9574,A50,C
+520,1,1,"Colombo, Mrs. Selma",female,36.3,0,0,C.A. 55382,101.4539,,S
+521,0,1,"Carter, Master Anders",male,12.9,0,0,STON/O 205061,51.9288,B7,Q
+522,1,1,"Sullivan, Mrs. Emily",female,36.2,0,1,S.O.C. 836946,67.1625,,S
+523,0,2,"Sullivan, Rev. Alfred",male,30.3,0,0,656725,23.8777,,S
+524,1,3,"Lewis, Miss Rosa",female,26.1,0,0,711477,8.4116,,S
+525,0,3,"Johnson, Mr. Oscar",male,14.7,0,0,C.A. 984128,11.1787,,S
+526,1,3,"Thomas, Mr. James",male,36.7,0,0,PC 442457,0.8816,,S
+527,1,1,"Rossi, Mr. Robert",male,33.5,0,0,A/5 155569,49.3124,B88,S
+528,0,3,"Weber, Mr. Joseph",male,,0,0,PC 205899,17.0748,,S
+529,0,1,"Sullivan, Mr. Nils",male,,0,0,PC 440033,71.5856,A117,C
+530,0,3,"Ferrari, Mr. Samuel",male,26.1,3,0,C.A. 395172,18.1245,,S
+531,1,3,"Hall, Mr. John",male,29.5,1,0,209795,16.2366,,S
+532,1,3,"Green, Mrs. Elise",female,37.1,0,0,STON/O 687680,0.8298,,S
+533,0,3,"Rossi, Mr. Ernest",male,,0,0,A/5 834511,12.2829,,S
+534,0,2,"Collins, Mr. Hassan",male,41.5,0,0,W./C. 294678,33.6224,,C
+535,0,1,"Berg, Mr. Hassan",male,23.2,0,0,STON/O 545098,45.6326,B124,S
+536,0,3,"Adams, Mr. Mohamed",male,27.0,0,1,STON/O 230212,6.389,,Q
+537,1,2,"Nilsson, Mr. Charles",male,49.7,0,0,PC 447800,9.853,,S
+538,0,2,"Nilsson, Mr. Michael",male,,0,0,S.O.C. 675920,23.216,D59,S
+539,1,1,"Phillips, Mr. Frederick",male,47.3,0,0,A/5 897531,24.3986,,C
+540,0,3,"Lindqvist, Master Walter",male,,1,0,495932,1.4649,,C
+541,1,1,"Ferrari, Miss Emily",female,10.2,0,1,PC 887887,106.1108,,S
+542,0,2,"Murphy, Rev. Giuseppe",male,,0,1,W./C. 372890,35.8568,,S
+543,0,3,"Williams, Mr. Ivan",male,30.4,4,5,S.O.C. 661434,10.5501,,Q
+544,0,3,"Berg, Mr. Karl",male,35.1,0,2,180750,14.095,,S
+545,1,1,"Berg, Mrs. Alice",female,41.9,0,0,S.O.C. 12583,138.3878,A101,S
+546,0,1,"Adams, Mr. Henry",male,43.5,1,0,S.O.C. 604027,120.918,,S
+547,1,3,"Romano, Mlle. Mary",female,10.4,0,2,STON/O 483559,15.3707,,S
+548,0,1,"Stewart, Mr. Walter",male,50.4,0,0,S.O.C. 769862,10.2505,A47,S
+549,1,1,"Collins, Mrs. Rosa",female,57.6,1,2,STON/O 799868,106.2279,A20,C
+550,1,3,"Weber, Mrs. Alice",female,39.1,0,0,PC 783193,11.1924,,S
+551,0,1,"Ferrari, Mr. Robert",male,53.8,0,2,A/5 494656,100.969,,C
+552,1,1,"Holm, Mr. Peter",male,39.1,0,0,A/5 228197,74.7115,,C
+553,1,3,"Lee, Mr. Anders",male,23.8,0,1,W./C. 212537,11.5318,,S
+554,0,1,"Scott, Mr. James",male,67.9,0,1,C.A. 177037,119.0455,,S
+555,1,3,"Adams, Mrs. Sofia",female,,0,0,A/5 225164,13.4769,G81,S
+556,0,1,"Petersen, Mr. Daniel",male,46.5,1,0,W./C. 628959,0,,C
+557,0,3,"Berg, Mr. George",male,25.1,4,0,PC 184847,3.1545,,C
+558,0,3,"Mitchell, Mr. Mohamed",male,9.4,1,0,647288,10.1445,,S
+559,1,1,"Allen, Mr. Erik",male,33.8,0,0,C.A. 628127,123.2098,,S
+560,1,2,"Edwards, Mme. Amelia",female,29.2,0,0,PC 255016,20.9138,,Q
+561,1,3,"Kelly, Mrs. Rosa",female,28.2,0,0,STON/O 74384,11.5669,,Q
+562,0,1,"Moore, Mr. Frank",male,38.9,0,0,A/5 257822,31.5204,B115,Q
+563,1,1,"King, Mrs. Julia",female,47.5,0,0,STON/O 798257,135.2929,A110,C
+564,0,3,"Wright, Miss Catherine",female,45.6,0,0,STON/O 590448,8.481,,S
+565,1,1,"Petersen, Mr. Johan",male,37.1,2,2,C.A. 392270,54.4004,,S
+566,1,3,"Rossi, Mrs. Hulda",female,,1,0,PC 535363,12.8557,,S
+567,0,2,"Turner, Mr. Anton",male,38.3,1,0,C.A. 677681,15.5141,E117,Q
+568,0,1,"Jackson, Mr. Arthur",male,50.5,0,2,S.O.C. 955150,59.909,A43,C
+569,0,2,"Gustafsson, Mr. Harold",male,47.9,0,0,W./C. 362122,10.7627,,S
+570,1,1,"Schmidt, Mlle. Mary",female,56.8,0,0,C.A. 452883,106.2383,A48,S
+571,0,1,"Nelson, Mr. Olof",male,47.1,1,0,W./C. 429649,89.2031,B28,C
+572,0,1,"Brown, Mr. Daniel",male,22.2,0,0,W./C. 8577,88.277,,C
+573,0,1,"Parker, Mr. Harold",male,,0,0,STON/O 353898,22.1487,,C
+574,1,3,"Sullivan, Mme. Anna",female,,0,1,STON/O 761448,17.6249,,Q
+575,0,1,"Esposito, Mr. Patrick",male,39.5,0,2,PC 18438,77.3237,,C
+576,0,3,"Lindqvist, Miss Emily",female,27.5,2,2,STON/O 691318,5.5482,,C
+577,0,3,"Weber, Rev. Joseph",male,20.7,1,5,W./C. 490478,10.0278,,S
+578,1,1,"Jackson, Mrs. Ellen",female,42.9,2,0,STON/O 804533,79.5938,B66,S
+579,0,3,"Schmidt, Miss Elise",female,17.7,2,1,S.O.C. 68808,0.5334,,S
+580,1,3,"Rossi, Miss Sofia",female,,0,0,117793,16.9588,,C
+581,0,1,"Smith, Mr. Harold",male,50.5,0,0,STON/O 445280,63.8456,,C
+582,0,3,"Colombo, Mr. Karl",male,33.6,1,0,A/5 525112,8.7973,,C
+583,1,3,"Clark, Mrs. Maria",female,19.9,1,0,C.A. 869941,10.8875,,S
+584,0,3,"Wilson, Mr. Samuel",male,,1,1,C.A. 411840,14.0549,,C
+585,1,3,"Esposito, Mr. Karl",male,,1,0,S.O.C. 763057,8.4088,,C
+586,0,2,"Wilson, Rev. Mohamed",male,,1,0,A/5 606193,35.1085,E124,S
+587,0,1,"Lee, Mr. James",male,46.8,3,0,W./C. 177394,78.3657,,S
+588,1,3,"Rossi, Mr. Johan",male,,0,0,125573,10.3325,,Q
+589,0,3,"Hansen, Master Charles",male,9.3,0,0,128980,15.7812,,S
+590,0,3,"Martin, Mr. Giuseppe",male,29.8,0,0,S.O.C. 132319,15.2225,,S
+591,1,3,"Holm, Miss Clara",female,7.2,0,0,S.O.C. 566163,7.9259,,C
+592,1,1,"Hill, Mrs. Margaret",female,30.1,0,0,C.A. 170041,91.3105,A9,S
+593,0,1,"Smith, Mr. Arthur",male,67.8,1,0,S.O.C. 467532,107.6242,A81,S
+594,0,3,"Davis, Mr. Frank",male,28.2,1,2,S.O.C. 579888,13.9051,,S
+595,1,1,"Young, Mr. Michael",male,48.0,0,0,S.O.C. 214660,95.304,B69,Q
+596,0,3,"Palsson, Mr. Johan",male,,0,1,STON/O 28168,13.6747,,S
+597,0,3,"Sullivan, Mr. Charles",male,23.3,0,1,PC 11342,21.3827,,Q
+598,0,3,"Schmidt, Mr. Richard",male,41.1,0,0,PC 579333,9.6988,F100,S
+599,0,3,"Lindqvist, Miss Elise",female,29.5,0,0,S.O.C. 748868,11.4542,,C
+600,0,1,"Palsson, Miss Lena",female,45.2,0,4,W./C. 492431,47.8675,B59,S
+601,1,3,"Moore, Miss Maria",female,24.9,0,0,S.O.C. 61200,13.5369,,C
+602,1,1,"Fischer, Mrs. Hilma",female,45.0,5,2,C.A. 131748,34.1177,,C
+603,0,3,"Davis, Mlle. Emily",female,32.7,4,0,W./C. 549946,12.5504,,S
+604,0,2,"White, Mr. Arthur",male,26.5,0,1,W./C. 804643,25.1878,,S
+605,0,1,"Jones, Dr. Richard",male,,1,1,374024,54.2,A85,S
+606,0,1,"Martin, Mr. Karl",male,44.8,1,0,STON/O 8246,126.4487,B65,S
+607,0,2,"Parker, Mr. Albert",male,12.3,0,0,STON/O 7092,27.1991,,C
+608,1,1,"Sullivan, Mr. Karl",male,,0,0,STON/O 698557,100.001,A33,S
+609,0,3,"Berg, Miss Hilma",female,24.5,3,1,A/5 164097,9.5379,,S
+610,0,3,"Collins, Mr. James",male,26.4,0,0,S.O.C. 160903,9.5819,,S
+611,1,2,"Lee, Mrs. Bridget",female,23.6,0,0,W./C. 620914,16.087,D10,S
+612,1,1,"Wilson, Mr. Frederick",male,35.1,0,0,A/5 233548,56.4513,B14,S
+613,0,2,"Wilson, Mr. Oscar",male,39.8,0,0,PC 223274,18.2155,,S
+614,0,2,"Johnson, Mr. Edward",male,37.9,1,0,PC 778301,26.0711,,S
+615,0,1,"Lewis, Dr. Charles",male,21.6,0,0,C.A. 858115,102.8393,,S
+616,0,3,"Allen, Mr. Frederick",male,39.5,0,0,PC 935896,17.0185,,Q
+617,0,3,"Palsson, Mr. Anton",male,11.3,3,1,A/5 629258,8.0217,,Q
+618,1,1,"Taylor, Mrs. Clara",female,71.1,1,0,W./C. 410203,54.1434,A147,S
+619,0,3,"Campbell, Miss Annie",female,29.6,0,0,S.O.C. 125888,10.7267,,S
+620,1,1,"Wilson, Miss Sarah",female,43.2,0,1,S.O.C. 122828,116.9585,,S
+621,1,1,"Collins, Mrs. Hilma",female,40.1,0,1,W./C. 373751,99.8876,A138,S
+622,0,3,"Hansen, Miss Hilma",female,,0,0,S.O.C. 578637,22.7187,,S
+623,0,2,"Mitchell, Mr. Karl",male,24.8,0,0,STON/O 195015,22.2863,,S
+624,1,3,"Young, Mrs. Jane",female,,1,0,A/5 73827,13.2696,,S
+625,1,2,"Martin, Miss Fatima",female,38.3,0,1,W./C. 871860,18.1592,,S
+626,1,1,"Lee, Col. James",male,37.2,1,1,213149,123.3064,,C
+627,0,2,"Clark, Mr. Ivan",male,43.0,0,0,537391,27.8334,C7,S
+628,0,2,"White, Mr. Harold",male,23.2,5,0,PC 375664,27.996,,Q
+629,1,1,"Hill, Mr. Anton",male,45.0,0,0,PC 656106,95.248,A95,Q
+630,1,3,"Allen, Miss Mary",female,16.6,0,0,STON/O 757383,13.9697,,S
+631,1,2,"Hill, Mlle. Maria",female,3.8,0,0,STON/O 728104,33.3725,,S
+632,1,3,"Fischer, Miss Elise",female,22.7,1,0,S.O.C. 750649,4.2093,,C
+633,1,3,"Esposito, Mr. John",male,,2,0,PC 379387,13.0968,,C
+634,0,3,"Palsson, Major Luigi",male,26.6,0,3,C.A. 151026,8.5033,,S
+635,0,3,"Young, Mr. Mohamed",male,22.3,0,0,W./C. 437726,11.5195,,S
+636,0,3,"Larsson, Miss Jane",female,24.0,0,0,C.A. 34679,9.3562,,S
+637,0,1,"Campbell, Mr. Nils",male,,0,0,STON/O 977696,139.4564,A55,S
+638,0,1,"Taylor, Mr. Luigi",male,,0,0,C.A. 425778,169.6527,,S
+639,0,3,"Eriksson, Mr. George",male,26.4,0,0,223203,9.0204,,C
+640,0,2,"Moore, Mr. William",male,,0,0,W./C. 508308,28.3361,,S
+641,0,2,"Holm, Mr. Frederick",male,32.5,4,0,348412,6.2648,C7,S
+642,0,2,"Ferrari, Mr. Peter",male,39.0,0,2,A/5 928362,23.2396,E42,Q
+643,0,3,"Larsson, Lady Johanna",female,39.8,0,0,S.O.C. 898531,11.329,,S
+644,1,1,"Fischer, Miss Catherine",female,38.7,0,1,PC 574713,128.1144,,S
+645,0,2,"Eriksson, Mr. Henry",male,16.8,0,0,STON/O 271473,47.6041,,S
+646,0,3,"Edwards, Mrs. Helen",female,22.6,1,2,A/5 463241,3.5385,,S
+647,0,3,"Anderson, Mr. William",male,39.3,0,1,163070,12.4997,,S
+648,0,1,"Ferrari, Mr. Charles",male,32.1,1,0,190030,69.7932,,C
+649,1,1,"Esposito, Mr. Ali",male,13.4,0,0,STON/O 153582,57.6361,B98,S
+650,0,3,"Williams, Mrs. Ellen",female,,1,0,C.A. 185660,6.6115,,S
+651,0,2,"Campbell, Mr. Oscar",male,50.0,0,3,PC 173525,27.033,,Q
+652,0,3,"Berg, Mr. Anton",male,,0,2,A/5 82588,8.8791,,S
+653,0,3,"Allen, Mrs. Hilma",female,,2,0,PC 120125,3.524,,S
+654,0,2,"Romano, Miss Clara",female,27.6,1,0,C.A. 573612,18.7109,,S
+655,1,1,"Petersen, Col. Giuseppe",male,,0,2,S.O.C. 859837,121.8089,,S
+656,0,2,"Sullivan, Major Anders",male,18.6,0,0,A/5 580604,9.6481,,C
+657,0,3,"Martin, Col. Hassan",male,,1,0,C.A. 18224,6.4876,,S
+658,0,3,"Weber, Miss Margaret",female,33.1,0,0,STON/O 579381,10.8425,,S
+659,0,3,"Holm, Mr. Nils",male,20.0,0,1,PC 323328,12.5232,,C
+660,0,2,"Brown, Mr. Oscar",male,17.0,1,0,PC 179688,33.0742,,Q
+661,1,1,"Wilson, Mrs. Sofia",female,,0,0,C.A. 410376,104.461,,S
+662,0,2,"Holm, Mr. Johan",male,,0,0,S.O.C. 167779,19.124,,S
+663,0,1,"Moore, Mr. Mohamed",male,59.3,5,0,W./C. 376517,90.303,B57,S
+664,0,3,"Wilson, Master Harold",male,13.1,0,0,S.O.C. 910051,14.4136,,S
+665,1,2,"Adams, Miss Helen",female,36.7,0,0,511150,23.8544,,S
+666,1,2,"Wright, Mrs. Alice",female,29.0,0,1,360462,31.4931,,S
+667,1,1,"Williams, Miss Ellen",female,39.5,1,0,PC 121364,87.867,A33,S
+668,1,3,"Ferrari, Miss Elise",female,23.5,0,0,STON/O 968152,11.0792,,C
+669,0,2,"Adams, Mr. Mohamed",male,,0,2,STON/O 626297,25.7725,,C
+670,0,3,"Thomas, Mr. Giuseppe",male,44.4,0,0,S.O.C. 867843,1.9385,,Q
+671,1,3,"Hill, Mr. David",male,38.1,0,1,11100,13.2235,,S
+672,0,2,"Berg, Mr. Samuel",male,31.6,0,0,W./C. 902683,26.8062,,S
+673,1,3,"Green, Mrs. Clara",female,21.9,0,0,STON/O 180453,10.059,,S
+674,1,1,"Ferrari, Capt. Giuseppe",male,46.6,1,2,354778,45.9332,,S
+675,1,1,"Johansson, Mrs. Sarah",female,30.2,0,0,C.A. 477663,67.9585,B32,C
+676,0,3,"Kelly, Mr. James",male,,1,0,201445,8.5187,,S
+677,1,1,"Wilson, Mrs. Amelia",female,,0,0,S.O.C. 831081,7.8018,,S
+678,0,1,"Hall, Mr. Robert",male,63.8,0,0,548108,12.6398,B123,S
+679,0,3,"Collins, Mr. Samuel",male,13.5,0,0,W./C. 216892,17.5789,,S
+680,0,3,"Scott, Master Nils",male,5.1,1,1,S.O.C. 901159,5.3406,,S
+681,1,3,"Romano, Mr. Ernest",male,,0,1,A/5 72973,21.0793,,S
+682,1,2,"Lee, Miss Catherine",female,31.3,0,0,C.A. 557673,41.1535,,S
+683,0,3,"Rossi, Mr. Joseph",male,32.5,0,0,C.A. 974099,11.3077,,S
+684,0,2,"Lee, Mr. Erik",male,14.7,0,0,604172,0,,S
+685,0,1,"Martin, Mr. Karl",male,48.3,0,0,A/5 365519,25.1646,,S
+686,0,2,"Murphy, Mr. Hassan",male,,1,0,C.A. 73828,24.4938,,Q
+687,1,3,"King, Dr. Michael",male,32.8,1,0,STON/O 612486,20.1617,,S
+688,1,1,"King, Miss Emily",female,40.2,1,0,W./C. 772947,56.1782,B66,S
+689,0,2,"Mueller, Mr. Richard",male,40.0,1,0,156084,39.5195,,S
+690,0,3,"Jackson, Mr. Anton",male,22.4,3,0,PC 920752,5.6166,,Q
+691,0,3,"Holm, Dr. Walter",male,16.0,3,0,A/5 44096,3.1723,,S
+692,0,3,"Johnson, Mr. Walter",male,17.5,1,0,A/5 549600,16.8388,,S
+693,1,2,"Clark, Mrs. Anna",female,27.1,0,0,C.A. 875627,27.6104,,S
+694,0,3,"Parker, Lady Catherine",female,25.0,1,0,305928,11.1006,,C
+695,0,3,"Stewart, Dr. George",male,36.1,0,0,PC 844453,3.3138,,S
+696,1,3,"Ferrari, Dr. Giuseppe",male,17.8,0,1,STON/O 101707,13.4784,,Q
+697,0,3,"Ferrari, Major Oscar",male,33.3,0,2,STON/O 93724,10.2542,,S
+698,0,3,"Wilson, Rev. Giuseppe",male,11.2,0,0,486289,13.6025,,S
+699,1,1,"Collins, Miss Maria",female,17.1,1,1,777442,38.7689,,S
+700,0,3,"Allen, Mr. Robert",male,18.9,0,4,845750,2.4051,,S
+701,1,3,"Brown, Mr. Frank",male,,0,0,315492,10.7201,,Q
+702,0,3,"Ricci, Miss Clara",female,,0,0,C.A. 23709,13.679,,S
+703,0,3,"Martin, Mr. Peter",male,,0,0,STON/O 405562,18.4737,,S
+704,1,2,"Berg, Mr. Nils",male,25.3,1,0,953220,33.6103,,Q
+705,1,3,"Weber, Mrs. Alice",female,35.0,0,0,A/5 369959,6.4932,,S
+706,1,2,"Stewart, Miss Amelia",female,,0,1,STON/O 395812,33.2696,,S
+707,1,3,"Johansson, Mrs. Lena",female,21.8,1,0,894419,9.6102,,S
+708,0,3,"Wright, Mr. Patrick",male,17.8,0,3,65934,8.1192,,S
+709,0,3,"Romano, Mr. Albert",male,21.8,5,0,A/5 206225,9.9159,,S
+710,1,1,"Brown, Mrs. Ellen",female,52.9,0,0,W./C. 148390,109.5871,B19,S
+711,0,3,"Adams, Miss Johanna",female,19.1,0,0,S.O.C. 944462,7.4596,,S
+712,1,2,"Clark, Mr. Anders",male,28.0,0,0,235903,23.5855,,S
+713,1,2,"Roberts, Mrs. Jane",female,,2,0,STON/O 649696,12.5426,E29,S
+714,0,3,"Campbell, Mrs. Anna",female,27.7,0,1,PC 970066,8.8681,,Q
+715,0,1,"Jones, Dr. Giuseppe",male,51.2,1,2,S.O.C. 503028,97.8507,,S
+716,0,1,"Stewart, Mr. Walter",male,46.2,2,0,W./C. 851775,59.8508,B98,S
+717,1,3,"Rossi, Mr. Harold",male,20.3,0,0,PC 369877,9.2409,,S
+718,0,1,"Davis, Mr. Samuel",male,,0,0,W./C. 60646,98.4564,A81,S
+719,0,3,"Clark, Mr. Ali",male,27.4,0,2,A/5 519970,7.4579,,C
+720,0,2,"Turner, Mr. Luigi",male,12.4,0,0,S.O.C. 110448,40.2551,,S
+721,1,2,"Adams, Mr. Anders",male,37.1,1,1,247525,15.3796,,S
+722,0,3,"Moore, Mr. Harold",male,11.3,1,0,905682,5.9909,,S
+723,0,3,"Johansson, Mr. William",male,,2,0,PC 968519,13.6439,,S
+724,1,3,"Andersson, Mr. Hassan",male,40.1,1,0,C.A. 978768,6.3749,,C
+725,0,3,"Campbell, Master Giuseppe",male,5.6,1,2,A/5 952805,18.9241,,S
+726,1,1,"Evans, Mr. Karl",male,42.0,0,1,W./C. 810043,63.956,A68,C
+727,1,2,"Mueller, Major William",male,26.8,0,0,S.O.C. 985439,38.7151,,Q
+728,0,2,"Lewis, Rev. Michael",male,40.2,0,1,C.A. 52988,21.5844,,S
+729,0,2,"Campbell, Mr. Samuel",male,,0,1,W./C. 371498,34.4949,,S
+730,0,1,"Roberts, Mr. Edward",male,19.6,1,0,STON/O 919398,47.8278,A84,S
+731,1,2,"Collins, Miss Julia",female,31.6,2,2,112392,22.554,,C
+732,0,3,"Nelson, Miss Hulda",female,12.3,0,1,C.A. 83255,6.3683,,Q
+733,0,3,"Clark, Mr. Luigi",male,,0,0,STON/O 692218,4.6707,,C
+734,0,2,"O'Brien, Mr. Ernest",male,28.3,0,0,C.A. 923984,16.56,,S
+735,0,2,"Lewis, Mr. Oscar",male,,0,2,C.A. 614160,22.1853,,S
+736,1,3,"Hall, Mr. Oscar",male,13.4,1,1,175872,3.6301,,S
+737,0,3,"Rossi, Miss Catherine",female,26.9,0,0,STON/O 949185,11.6878,,S
+738,0,3,"Larsson, Dr. Alfred",male,1.2,0,0,PC 997062,0,,S
+739,1,2,"Hill, Miss Helen",female,14.3,0,0,623385,10.1187,,S
+740,0,2,"Martin, Mr. Mohamed",male,26.9,0,0,S.O.C. 886066,20.1325,,S
+741,0,2,"Adams, Miss Anna",female,26.4,0,0,A/5 125309,40.2523,,S
+742,0,1,"Lee, Capt. Michael",male,,0,0,A/5 579985,115.5089,A139,S
+743,0,1,"Andersson, Mr. Ernest",male,22.9,0,1,PC 963587,128.3436,,S
+744,0,2,"White, Mr. Daniel",male,,1,0,A/5 763693,29.9492,C130,S
+745,1,2,"O'Brien, Miss Elizabeth",female,,0,0,C.A. 833776,13.5587,,C
+746,0,3,"Hansen, Mrs. Emily",female,,0,0,STON/O 159789,9.5664,,S
+747,0,3,"Nelson, Col. Charles",male,36.6,0,0,STON/O 722401,12.6196,,S
+748,0,3,"Mitchell, Rev. Albert",male,,0,0,C.A. 412262,4.8854,,S
+749,0,3,"Kelly, Mme. Bridget",female,17.8,0,0,PC 693702,15.8423,,C
+750,1,3,"Brown, Miss Bridget",female,35.1,0,2,W./C. 429873,17.9755,,S
+751,0,2,"Carter, Mr. Thomas",male,36.4,1,0,STON/O 233060,14.5796,,S
+752,0,3,"Williams, Mr. Ali",male,,0,0,PC 805092,8.6722,,S
+753,0,1,"Holm, Rev. Arthur",male,,0,1,PC 348605,36.574,A10,C
+754,0,3,"Edwards, Mr. Erik",male,31.6,0,1,A/5 36418,9.6387,,S
+755,1,1,"Weber, Mrs. Elizabeth",female,46.1,1,0,779727,106.3359,B101,S
+756,0,3,"Stewart, Mr. Johan",male,13.1,0,0,C.A. 605190,5.9181,,Q
+757,0,3,"Hansen, Mr. Ivan",male,26.5,0,0,PC 800749,7.7078,,Q
+758,0,2,"Murphy, Mr. Giuseppe",male,28.6,1,3,589130,29.7199,,S
+759,0,1,"Anderson, Master Giuseppe",male,3.9,0,0,A/5 39283,149.9446,B105,C
+760,0,2,"O'Brien, Mr. Erik",male,,0,0,STON/O 540420,4.5567,,Q
+761,1,2,"Clark, Mr. James",male,24.5,0,3,929517,14.5624,,S
+762,0,3,"Collins, Mr. Peter",male,27.8,1,0,PC 645979,14.951,,S
+763,0,3,"Phillips, Miss Julia",female,16.8,0,0,C.A. 756111,21.4616,,S
+764,0,3,"Smith, Mr. Lars",male,24.5,0,0,S.O.C. 481870,9.1345,,S
+765,0,2,"Evans, Dr. James",male,33.1,2,0,C.A. 321602,8.5306,,S
+766,0,3,"Evans, Mr. George",male,37.6,0,0,S.O.C. 616846,6.9845,,C
+767,0,3,"Esposito, Miss Selma",female,17.2,0,0,A/5 96775,16.2418,,S
+768,0,1,"Ricci, Mr. Robert",male,32.9,0,0,W./C. 123994,82.3169,,S
+769,1,2,"Nelson, Miss Elizabeth",female,,3,1,C.A. 150824,29.9795,,S
+770,0,3,"Johansson, Miss Elise",female,38.1,1,0,STON/O 225164,2.6712,,C
+771,0,3,"Eriksson, Mr. James",male,33.6,0,0,PC 528217,10.152,,S
+772,0,1,"Phillips, Capt. William",male,54.6,0,0,STON/O 638058,98.3411,,S
+773,0,3,"Petersen, Mrs. Amelia",female,29.5,1,1,A/5 87847,8.2222,,C
+774,1,1,"Evans, Rev. George",male,,0,0,349824,120.4903,B44,C
+775,0,3,"Anderson, Mrs. Kristina",female,8.4,1,0,C.A. 280588,14.6765,,S
+776,0,3,"Johansson, Mr. James",male,30.4,0,1,594692,11.9453,,S
+777,0,1,"Johnson, Master John",male,5.6,0,0,A/5 323733,72.7095,,S
+778,0,3,"Hansen, Mr. Robert",male,27.4,0,0,A/5 287050,12.474,,S
+779,1,2,"Eriksson, Mrs. Helen",female,23.1,0,1,996796,11.4995,,S
+780,0,3,"Edwards, Mr. Walter",male,21.3,1,1,539205,4.3746,,S
+781,1,3,"Ferrari, Mr. Albert",male,18.2,0,0,C.A. 110694,13.5031,,C
+782,1,1,"Nilsson, Mr. George",male,32.5,0,1,STON/O 623408,85.3105,A103,S
+783,1,1,"Stewart, Miss Helen",female,47.9,2,2,442435,67.3875,A148,S
+784,0,1,"Green, Major Ali",male,,0,0,C.A. 350330,83.1923,A89,S
+785,1,1,"Moore, Mr. Albert",male,36.1,1,0,C.A. 257620,108.8525,,S
+786,0,1,"Esposito, Mr. Karl",male,52.6,1,0,W./C. 962491,97.2903,,S
+787,0,3,"Holm, Miss Hilma",female,28.0,0,0,S.O.C. 29202,11.2115,,S
+788,1,2,"Taylor, Mrs. Fatima",female,43.5,0,0,A/5 317604,11.6309,,S
+789,0,2,"Palsson, Mr. William",male,33.6,0,0,488506,23.1902,,S
+790,1,2,"Berg, Miss Catherine",female,21.3,0,0,C.A. 422216,17.0414,,C
+791,1,1,"Esposito, Mrs. Johanna",female,41.9,1,3,824650,98.1677,,C
+792,0,1,"Colombo, Mr. Mohamed",male,51.4,0,0,W./C. 514405,67.5765,A65,S
+793,1,3,"Nilsson, Mrs. Sarah",female,25.8,0,0,625719,16.1961,,S
+794,1,1,"Rossi, Mr. Joseph",male,,0,0,S.O.C. 256958,121.8979,,C
+795,0,3,"Petersen, Mrs. Anna",female,12.6,1,0,S.O.C. 761636,4.9125,,Q
+796,1,3,"Moore, Mr. Michael",male,,0,0,A/5 599626,9.7071,,C
+797,1,1,"Rossi, Mrs. Helen",female,50.2,1,0,S.O.C. 705055,118.6882,A70,S
+798,1,1,"O'Brien, Mrs. Sarah",female,43.4,0,0,A/5 67817,30.6149,,S
+799,0,2,"Johnson, Dr. Lars",male,19.6,0,1,A/5 485387,27.1681,,S
+800,0,2,"Schmidt, Major Giuseppe",male,20.7,0,0,S.O.C. 388125,14.4481,,S
+801,0,1,"Williams, Mr. Giuseppe",male,58.9,0,0,A/5 394514,98.7034,,C
+802,0,1,"Young, Mr. Giuseppe",male,37.0,5,3,S.O.C. 429360,63.2352,,S
+803,0,3,"Holm, Mr. David",male,30.6,0,0,PC 867268,12.5997,,S
+804,1,1,"Martin, Mrs. Sofia",female,36.8,0,3,STON/O 199049,43.6306,B129,Q
+805,0,3,"King, Miss Maria",female,14.5,0,0,PC 24823,9.5419,,S
+806,1,3,"Roberts, Miss Julia",female,4.3,2,2,PC 140093,7.1712,,S
+807,0,1,"Weber, Major Albert",male,64.5,1,1,W./C. 965853,105.1983,,S
+808,1,3,"Berg, Mlle. Johanna",female,20.9,0,0,C.A. 564443,16.2738,,S
+809,0,1,"Davis, Master Peter",male,10.2,0,0,STON/O 826673,127.718,A68,C
+810,0,3,"Larsson, Mrs. Julia",female,25.5,0,0,C.A. 78667,15.7344,,S
+811,1,3,"Romano, Mrs. Lena",female,12.8,1,0,PC 28200,7.2076,,S
+812,0,2,"Murphy, Mr. Arthur",male,22.2,1,0,A/5 637956,23.084,,S
+813,0,3,"Johnson, Mr. Richard",male,22.0,5,0,S.O.C. 944722,1.8643,,S
+814,1,1,"Schmidt, Mrs. Julia",female,49.5,0,0,C.A. 993947,46.7077,A80,S
+815,0,1,"Nilsson, Mr. Edward",male,24.5,0,0,W./C. 822126,55.8923,,C
+816,1,3,"Weber, Col. George",male,13.3,1,1,W./C. 59693,7.9676,,S
+817,1,1,"Mitchell, Miss Sofia",female,36.7,0,0,780207,83.1243,A34,S
+818,0,1,"Martin, Mr. Mohamed",male,42.1,0,0,464363,45.627,A26,S
+819,0,1,"White, Mr. Mohamed",male,23.9,0,0,W./C. 479417,100.2353,,S
+820,0,2,"Edwards, Mr. Alfred",male,,0,1,A/5 358713,17.969,,S
+821,1,3,"Esposito, Miss Maria",female,37.7,0,1,C.A. 320439,18.246,,S
+822,1,3,"Weber, Mr. Samuel",male,36.1,1,0,C.A. 315637,13.0859,,S
+823,1,1,"Young, Mr. Arthur",male,36.4,0,0,S.O.C. 828062,24.1728,A121,Q
+824,0,3,"O'Brien, Master Walter",male,6.2,0,0,W./C. 986648,14.0148,,Q
+825,0,2,"Green, Mrs. Fatima",female,28.3,0,0,W./C. 401982,11.8247,,S
+826,0,1,"Turner, Mr. Daniel",male,35.1,0,2,820176,0,,S
+827,0,3,"Anderson, Mr. Ali",male,19.9,0,2,495761,6.9094,,C
+828,1,2,"Stewart, Miss Catherine",female,20.1,0,0,C.A. 274383,15.9315,,C
+829,0,3,"Eriksson, Col. David",male,,0,2,A/5 337873,4.5524,,S
+830,0,3,"Gustafsson, Mr. John",male,27.2,1,1,W./C. 555064,24.0448,,S
+831,0,3,"Schmidt, Miss Maria",female,36.2,0,0,593767,15.3502,,S
+832,0,3,"Scott, Miss Annie",female,32.0,1,0,PC 489337,0.1718,,S
+833,1,1,"Rossi, Master Anders",male,,0,0,S.O.C. 869454,104.8451,A58,S
+834,1,1,"Colombo, Mrs. Fatima",female,46.8,2,2,C.A. 910370,150.6733,A38,S
+835,0,1,"Johansson, Master William",male,,0,0,A/5 691138,88.6974,A60,Q
+836,1,1,"Hansen, Mr. Olof",male,49.9,1,1,A/5 399895,120.9398,A32,S
+837,1,1,"Adams, Mrs. Margaret",female,43.9,0,0,C.A. 333272,56.3279,B93,S
+838,1,3,"Lindqvist, Miss Agnes",female,,0,0,PC 878170,11.7467,,Q
+839,0,3,"Williams, Rev. Harold",male,,0,0,PC 48573,12.3984,,S
+840,1,1,"Adams, Miss Anna",female,,0,0,STON/O 864240,103.4129,A45,Q
+841,0,3,"White, Mrs. Alice",female,31.6,0,0,W./C. 279062,10.6326,,S
+842,0,1,"Davis, Dr. Joseph",male,41.5,0,0,PC 941770,16.1471,A17,S
+843,0,3,"Smith, Mrs. Elise",female,3.8,0,0,PC 644416,12.0575,,S
+844,0,3,"Lewis, Mrs. Catherine",female,,0,0,C.A. 100393,9.1683,,S
+845,1,2,"Parker, Mme. Lena",female,22.0,0,0,C.A. 153275,0,D13,C
+846,0,3,"Kelly, Mr. Patrick",male,13.8,0,1,A/5 660253,19.0693,,Q
+847,0,2,"Larsson, Mr. Daniel",male,10.6,1,0,W./C. 915327,7.4218,,S
+848,1,2,"Brown, Mr. Ernest",male,,0,0,STON/O 871399,21.0014,E76,S
+849,0,2,"Weber, Major Charles",male,38.9,0,0,C.A. 233634,1.1591,,S
+850,0,3,"Wilson, Rev. Giuseppe",male,,0,0,S.O.C. 175853,8.3813,,S
+851,0,3,"Andersson, Miss Catherine",female,,0,2,STON/O 311899,11.6295,,S
+852,0,2,"Phillips, Mr. Richard",male,26.6,1,0,63099,14.0426,,S
+853,0,3,"Young, Mr. Patrick",male,19.9,1,0,PC 148262,12.0735,,S
+854,1,3,"Evans, Mrs. Annie",female,30.0,0,0,C.A. 628516,10.1689,,S
+855,0,2,"Larsson, Mr. Nils",male,,3,0,W./C. 935403,19.519,,S
+856,1,3,"Lee, Mrs. Jane",female,39.0,1,2,W./C. 381160,10.5325,,S
+857,1,2,"Evans, Rev. Daniel",male,,0,0,C.A. 877920,39.4485,,S
+858,1,1,"Rossi, Miss Hulda",female,56.6,1,0,W./C. 594095,122.3632,B98,S
+859,1,1,"Clark, Miss Margaret",female,,0,0,C.A. 948692,21.5746,,S
+860,0,3,"Lindqvist, Mr. Anders",male,,0,1,C.A. 953192,4.4223,G47,S
+861,0,3,"Phillips, Mr. John",male,21.2,4,0,W./C. 51121,5.746,,S
+862,1,3,"Kelly, Miss Elise",female,25.4,0,0,350976,1.2883,,S
+863,1,3,"Jackson, Mrs. Jane",female,20.5,0,0,PC 898555,15.4109,,S
+864,0,3,"White, Mrs. Alice",female,20.6,0,0,S.O.C. 565400,15.5148,,S
+865,0,1,"Hall, Rev. Karl",male,28.2,2,0,C.A. 855141,71.7635,,C
+866,1,3,"Davis, Mrs. Emily",female,42.6,0,0,C.A. 230612,22.9687,,S
+867,1,3,"Mueller, Major Patrick",male,,0,0,S.O.C. 202577,1.7318,,S
+868,0,3,"Eriksson, Miss Lena",female,,0,0,A/5 336706,15.0794,,S
+869,0,3,"Lewis, Master Patrick",male,12.9,5,0,S.O.C. 329712,17.399,,S
+870,0,3,"Wilson, Miss Emily",female,36.4,0,0,180664,15.402,,C
+871,1,3,"Evans, Mrs. Julia",female,26.5,3,0,C.A. 627774,2.2087,,Q
+872,0,1,"Gustafsson, Mr. Richard",male,41.1,0,0,PC 905642,134.8121,,S
+873,1,1,"Young, Mrs. Johanna",female,40.7,0,0,W./C. 189052,85.0209,,C
+874,0,2,"Hansen, Master Harold",male,2.4,0,0,PC 187028,17.8999,,C
+875,0,3,"Moore, Mr. Samuel",male,25.1,0,0,S.O.C. 63019,3.9092,,S
+876,1,1,"Brown, Mrs. Maria",female,,0,0,181767,101.0014,A89,S
+877,0,3,"Wright, Dr. Albert",male,37.9,1,0,S.O.C. 41657,19.6142,,S
+878,1,3,"King, Mrs. Kristina",female,,0,0,S.O.C. 965689,5.8606,,S
+879,0,3,"Thomas, Miss Margaret",female,20.1,1,0,STON/O 44610,12.7643,,Q
+880,0,3,"Martin, Miss Lena",female,,0,0,S.O.C. 591344,4.5121,,S
+881,0,1,"Andersson, Mr. Frederick",male,33.3,0,0,STON/O 110385,60.0099,A74,C
+882,1,3,"Wright, Mr. Charles",male,35.4,1,0,318661,6.5096,,C
+883,0,3,"Davis, Mr. Albert",male,,0,2,A/5 748016,13.081,,S
+884,0,3,"Adams, Dr. William",male,,0,0,A/5 692634,13.6721,,Q
+885,0,3,"Turner, Mr. William",male,7.6,0,2,C.A. 599254,7.3307,,Q
+886,1,3,"Gustafsson, Mrs. Mary",female,4.1,1,0,W./C. 512932,9.9844,,S
+887,0,3,"White, Mr. Henry",male,26.4,1,0,S.O.C. 344281,14.0727,,S
+888,0,3,"Clark, Mr. Giuseppe",male,39.3,1,0,582697,11.9069,,S
+889,1,3,"Thomas, Mr. Harold",male,19.5,0,0,A/5 464495,8.8129,,C
+890,1,1,"Allen, Mr. Giuseppe",male,38.0,3,2,PC 485479,97.5452,A75,S
+891,1,1,"Ricci, Mr. Olof",male,56.4,0,0,S.O.C. 169923,144.0963,B17,S
